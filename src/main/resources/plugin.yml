@@ -1,0 +1,8 @@
+name: Learning_coding
+version: 1.0-SNAPSHOT
+main: com.lagon.learning_coding.Learning_coding
+api-version: '1.20'
+commands:
+  스폰의별:
+    description: 우클릭 시 스폰으로 이동하는 특별한 네더의 별을 지급합니다.
+    usage: /스폰의별 [플레이어이름]
