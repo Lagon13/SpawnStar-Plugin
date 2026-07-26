@@ -18,5 +18,7 @@
 힘들게 개발한 개발자를 위해 기프트콘이나 문화상품권을 후원해주신다면 감사하게받겠습니다.
 💌 **선물 보내실 곳 (Email):** `seonukim130@gmail.com`
 
+*This project is Open Source. Feel free to check out the code and use it*
+
 ---
 *MIT License*
